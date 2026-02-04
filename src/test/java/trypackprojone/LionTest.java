@@ -7,4 +7,9 @@ public class LionTest {
     public void outingTest(){
         System.out.println("OUTED");
     }
+    @Test
+    public void outingTestUp(){
+        System.out.println("OUTING");
+    }
+
 }
